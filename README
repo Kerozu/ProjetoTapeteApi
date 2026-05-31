@@ -1,0 +1,30 @@
+BAIXE!!!
+
+- Python 3.12+
+- Django
+- Django REST Framework
+- SQLite
+- Requests
+- Django CORS Headers
+- Swagger/OpenAPI (drf-spectacular)
+
+CLONAR
+
+git clone <url-do-repositorio>
+
+INSTALL
+
+pip install django
+pip install djangorestframework
+pip install requests
+pip install django-cors-headers
+pip install drf-spectacular
+
+ROTAS
+
+http://127.0.0.1:8000/admin/ #AINDA NÃO PRONTO
+http://127.0.0.1:8000/api/ #BASE PARA OUTROS CODIGOS
+http://127.0.0.1:8000/precos #PARA GET NOS PREÇOS
+http://127.0.0.1:8000/api/schema/ #para baixar a api.yaml
+http://127.0.0.1:8000/api/redoc/ #para baixar a api.yaml caso o outro não funcione
+http://127.0.0.1:8000/api/docs/ #documentação da api
